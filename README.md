@@ -42,11 +42,11 @@ Works with Claude Code, Cursor, Codex, Copilot, Windsurf, and more.
 
 ## Usage
 
-Once installed, open your website's repository in your AI agent and ask:
+Once installed, open your website's repository in your AI agent and use the following commands:
 
-```
-Audit my website for agent readiness.
-```
+### `/llmbuys audit [url]`
+Run the full agent readiness audit. 
+You can provide a specific URL, or just run `/llmbuys audit` and it will try to find your production URL automatically.
 
 The skill will:
 
@@ -83,25 +83,16 @@ See → examples/invideo/report.md
 
 ---
 
-## Fix mode
+### `/llmbuys fix`
 
-After the audit:
-
-```
-Fix the agent readiness issues.
-```
-
+After the audit, this command enters fix mode.
 The skill proposes specific fixes — new `llms.txt`, canonical pricing docs, FAQ content, structured data — and asks for confirmation before changing anything.
 
 ---
 
-## Re-run / verify
+### `/llmbuys verify`
 
-```
-Run the agent readiness audit again.
-```
-
-Shows before/after comparison:
+Re-runs the audit to show a before/after comparison:
 
 ```
 Before: 64/100

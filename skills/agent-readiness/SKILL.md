@@ -23,21 +23,20 @@ The audit evaluates six areas: Discoverability, Business Understanding, Factual 
 ## Core loop
 
 ```
-Audit → Diagnose → Fix → Verify
+/llmbuys audit → /llmbuys fix → /llmbuys verify
 ```
 
 ---
 
-## When to activate this skill
+## Commands and Triggers
 
-Activate when the user asks any of:
+The user will interact with this skill using pseudo-commands. When you see these commands, DO NOT engage in conversational pleasantries. Immediately acknowledge the command and begin the workflow.
 
-- "Audit my website for agent readiness"
-- "Check my website's AI readiness"
-- "Run an agent readiness audit"
-- "How well does AI understand my website?"
-- "Fix the agent readiness issues"
-- "Run the audit again"
+- **`/llmbuys audit [url]`** → Trigger **WORKFLOW 1: Full Audit**. Use the provided URL if available.
+- **`/llmbuys fix`** → Trigger **WORKFLOW 2: Fix Mode**.
+- **`/llmbuys verify`** → Trigger **WORKFLOW 3: Verification**.
+
+You should also activate these workflows if the user asks in natural language (e.g., "audit my website", "fix the issues").
 
 ---
 
@@ -187,7 +186,7 @@ Tell the user:
 
 ## WORKFLOW 2: Fix Mode
 
-When the user asks to fix issues, follow this process.
+When the user types `/llmbuys fix` or asks to fix issues, follow this process.
 
 ### Step 1 — Read the latest report
 
@@ -241,7 +240,7 @@ For each confirmed fix:
 
 ## WORKFLOW 3: Verification
 
-When the user asks to re-run the audit:
+When the user types `/llmbuys verify` or asks to re-run the audit:
 
 ### Step 1 — Check for previous report
 

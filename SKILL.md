@@ -29,33 +29,16 @@ This skill audits your website by asking the questions your customers ask AI, ch
 
 Read the full instructions in `skills/agent-readiness/SKILL.md`.
 
-### Quick start
+The user will interact with this skill using pseudo-commands. When you see these commands, immediately execute the corresponding workflow without engaging in normal conversational pleasantries.
 
-When a user asks any of the following, run the full audit workflow:
+### `/llmbuys audit [url]`
+Run the full audit workflow. If a URL is provided, use it as the target.
 
-- "Audit my website for agent readiness"
-- "Check my website's AI readiness"
-- "Run an agent readiness audit"
-- "How well does AI understand my website?"
+### `/llmbuys fix`
+Run the fix workflow to resolve issues found in the audit.
 
-### Fix mode
-
-When a user asks:
-
-- "Fix the agent readiness issues"
-- "Fix the issues from the audit"
-
-Run the fix workflow from `skills/agent-readiness/SKILL.md`.
-
-### Verification
-
-When a user asks:
-
-- "Run the audit again"
-- "Re-run the agent readiness audit"
-- "Did my score improve?"
-
-Run the verification workflow from `skills/agent-readiness/SKILL.md`.
+### `/llmbuys verify`
+Run the verification workflow to compare before/after scores.
 
 ## Installation
 
